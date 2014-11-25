@@ -1,3 +1,5 @@
+### 17-23 November 2014
+
 _Just coming back from my holiday in Iceland on wednesday there was a lot to do this first week!_
 
 * I "met" my mentor Marcin on skype. We talked about the project and our expectations and how to proceed. I am very happy to have such great support during this endeavor!
