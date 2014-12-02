@@ -1,6 +1,6 @@
 ### 24-30 November 2014
 
-__Lets get to it! 
+_Lets get to it! 
 
 * I have sent all project information to the LearnItGirl team. 
 
