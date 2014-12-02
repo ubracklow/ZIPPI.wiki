@@ -1,6 +1,6 @@
 ### 01-07 December 2014
 
-_I spend last week in Python school - reading and watching online resources on data types, methods, functions, etc. It is too much information to actually remember or scribble down in your notebook. But what I also learned is that apart from knowing stuff, knowing where to look for information and solutions is just as important to be a successful programmer. _
+_I spend last week in Python school - reading and watching online resources on data types, methods, functions, etc. It is too much information to actually remember or scribble down in your notebook. But what I also learned is that apart from knowing stuff, knowing where to look for information and solutions is just as important to be a successful programmer._
 
 Here is what is going on this week:
 
