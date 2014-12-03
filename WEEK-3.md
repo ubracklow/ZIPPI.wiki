@@ -6,4 +6,4 @@ Here is what is going on this week:
 
 * Skyped with Marcin and did a recap of what I have learned last week. He gave me some tips on further resources and answered some of my questions. Especially recursion is still a little mystery to me.... 
 * I wrote my first bit of code for ZIPPI today - yay! And added, committed and pushed it to here - double yay!
-
+* As I have a non-tech background (quiz me on Human Resources Management and Fashion Retail!!!) I am completing a MIT "Introduction to Computer Science and Programming" lecture online and have read up on general architecture of computers and computer programms. 
