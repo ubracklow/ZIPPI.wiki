@@ -1,4 +1,4 @@
-12. - 18. January 2015
+12 - 18 January 2015
 
 _After a bad cold sent me to bed by wednesday last week I resumed work on monday._
 
