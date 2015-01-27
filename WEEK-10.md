@@ -1,4 +1,4 @@
-19 - 25 January 2015
+## 19 - 25 January 2015
 
 
 * I still havent found the solution to Error 500 when deploying to Heroku. Seems to have something to do with the DB, but investigation is still to be susccessful.
