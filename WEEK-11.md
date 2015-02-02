@@ -6,5 +6,7 @@ _Last week I took the Codeacedemy tutorial on Python. It was good to repeat some
 
 * Eventhough some usercases (e.g. edit pin, delete pin) need to be added I am now starting to work on integrating the map into my app. So focus for this week is to learn everything about geocoding, different Map APIs, static maps etc. to find the best aproach for Zippi.
 
+* Saturday: Python Basics Workshop. Great to meet other learners. Finally understood list comprehension.  
+
 
 ![http://i205.photobucket.com/albums/bb9/srsen/knMAPS_main0.jpg](http://i205.photobucket.com/albums/bb9/srsen/knMAPS_main0.jpg)
